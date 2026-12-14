@@ -1,0 +1,11 @@
+{
+ "n_points": 168,
+ "log_gain_ratio": {
+  "spearman": -0.5933553693000139,
+  "p": 2.34466127808328e-17
+ },
+ "log_effective_drive_ratio": {
+  "spearman": -0.8012946684892485,
+  "p": 7.094728401309521e-39
+ }
+}

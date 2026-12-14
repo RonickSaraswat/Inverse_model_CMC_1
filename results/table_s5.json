@@ -1,0 +1,69 @@
+{
+ "floor_ratio": 1e-14,
+ "A_prior_sd_floor": {
+  "rho_ratio": {
+   "log_gain_ratio": 8.536377500389937,
+   "log_effective_drive_ratio": 3.2082447867716524,
+   "log_coupling_ratio_effect_grouped": 5.5871416762882475,
+   "log_coupling_ratio_pyramidal": 2.8866424457051543,
+   "log_self_inhibition_ratio": 180.69890089874121,
+   "log_self_inhibition_ratio_all_layers": 152.47641066118,
+   "log_tau_ratio": 2.106288607272476,
+   "log_tau_common_mode": 1.524359782946015
+  },
+  "identified_dimension": {
+   "raw_std_0.05": 33,
+   "raw_std_0.1": 38,
+   "raw_std_0.25": 43,
+   "raw_std_0.5": 48,
+   "raw_std_0.635": 50,
+   "raw_std_5": 60,
+   "raw_std_50": 68
+  },
+  "kappa_min_plausible": 0.9999999980524504,
+  "kappa_min_raw_5": 0.9999999878516369,
+  "kappa_min_raw_50": 0.9999987851658563
+ },
+ "B_box_floor": {
+  "rho_ratio": {
+   "log_gain_ratio": 1.0018864564051646,
+   "log_effective_drive_ratio": 1.0061993765786883,
+   "log_coupling_ratio_effect_grouped": 1.3223234636116783,
+   "log_coupling_ratio_pyramidal": 1.4057084650067522,
+   "log_self_inhibition_ratio": 455.89663218742254,
+   "log_self_inhibition_ratio_all_layers": 440.97607652636884,
+   "log_tau_ratio": 1.0108871896363878,
+   "log_tau_common_mode": 1.0100794767831502
+  },
+  "kappa_min_any_arm": 0.9999999998252537,
+  "arms": [
+   5.0,
+   3.0,
+   1.0,
+   0.5,
+   0.1,
+   0.1
+  ]
+ },
+ "C_log_vs_raw": {
+  "rho_ratio": {
+   "log_gain_ratio": 1.0316573649510403,
+   "log_effective_drive_ratio": 1.0163478125232062,
+   "log_coupling_ratio_effect_grouped": 1.9954901167242594,
+   "log_coupling_ratio_pyramidal": 1.3282330259294304,
+   "log_self_inhibition_ratio": 362.5071698168888,
+   "log_self_inhibition_ratio_all_layers": 339.8865438156105,
+   "log_tau_ratio": 1.0168255012909708,
+   "log_tau_common_mode": 1.0126846640553164
+  },
+  "kappa_min_raw": 0.9999999999982614,
+  "kappa_min_log": 0.9999999999951311
+ },
+ "D_reparameterisation": {
+  "euclidean_range": [
+   0.5577226443640276,
+   0.8623632891366239
+  ],
+  "invariant_max_abs_change": 1.8207657603852567e-14
+ }
+}

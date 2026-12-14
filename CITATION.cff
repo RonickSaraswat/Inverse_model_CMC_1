@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Code for: How much does resting EEG constrain estimates of local excitation-inhibition ratios?"
+type: software
+license: MIT
+repository-code: "https://github.com/RonickSaraswat/Inverse_model_CMC_1"
+authors:
+  - family-names: Saraswat
+    given-names: Ronick
+  - family-names: O'Reilly
+    given-names: Christian
+preferred-citation:
+  type: article
+  title: "How much does resting EEG constrain estimates of local excitation-inhibition ratios? A variance-ratio check of prior dependence in a canonical microcircuit model"
+  authors:
+    - family-names: Saraswat
+      given-names: Ronick
+    - family-names: O'Reilly
+      given-names: Christian

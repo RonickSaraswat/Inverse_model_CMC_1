@@ -1,0 +1,213 @@
+{
+  "script": "run_matched_jacobian.py",
+  "timestamp_utc": "2026-08-04T19:07:56.934585+00:00",
+  "certificate": "results_estimability/channel_certificate_20260804/channel_certificate.json",
+  "leadfield_dir": "results_estimability/matched_leadfield_20260804",
+  "config": "cmc_inverse/configs/small_synthetic.yaml",
+  "seed": 11,
+  "n_steps": 1000,
+  "band_hz": [
+    1.0,
+    45.0
+  ],
+  "jacobian_cache_key": "f6ea7f2a9a63eb4c",
+  "jacobian_from_cache": false,
+  "jacobian_shape": [
+    11968,
+    152
+  ],
+  "observable_signal_std": 8771.715719966725,
+  "sigma": 219.29289299916815,
+  "sigma_convention": "sigma = observable_signal_std / 40",
+  "isotropic_path_relative_error_vs_JtJ": 1.7520012872019953e-05,
+  "operating_point": {
+    "background_drive": 0.5,
+    "background_drive_pop": 2,
+    "self_gain": 1.6875,
+    "self_gain_multiplier": 0.05,
+    "default_gains": [
+      33.75,
+      128.0,
+      128.0,
+      33.75,
+      33.75,
+      33.75,
+      128.0,
+      33.75,
+      33.75,
+      1.6875,
+      1.6875,
+      1.6875,
+      1.6875,
+      1.6875,
+      1.6875
+    ]
+  },
+  "operating_point_admissibility": {
+    "source": "results_estimability/selfconn_admissibility_low_20260727/selfconn_admissibility.json",
+    "self_gain_admissible_set": [
+      0.0,
+      0.675,
+      1.6875,
+      3.375
+    ],
+    "canonical_value_admissible": false,
+    "measured_at_this_point": {
+      "pyramidal_rate_hz": 4.212,
+      "aperiodic_exponent": 1.1131
+    },
+    "note": "the legacy cached Jacobian 35176678edc0343e sits at drive 0.0 and self-gain 33.75, both marked inadmissible by pre-declared gates"
+  },
+  "geometry": {
+    "lead_field_sha256": "97422db124a3c0f3f61a19e7808ce2275bdd95d677a080726bff6e13a9837dec",
+    "lead_field_shape": [
+      16,
+      8
+    ],
+    "lead_field_scale_convention": "frobenius_matched_to_random_sample",
+    "lead_field_scale_value": 0.004836319746935058,
+    "channel_ordering_sha256": "a746a3b35480243597a57eac512598f7d11b0d6f53977c4ad80006d900b494c7",
+    "reference_operator_sha256": "843835005f4f45b388adab358972a6f6aebfcdc4c19790bc75ace8edeb350de8",
+    "reference_mode": "pool_average_then_subset",
+    "label_set_name": "primary_lobar",
+    "source_vertices": [
+      {
+        "label": "superiorfrontal-lh",
+        "hemi": "lh",
+        "vertex": 7592,
+        "gain_column": 7592,
+        "position_m": [
+          -0.01139365366992034,
+          0.053722342668732985,
+          0.07942876678858529
+        ],
+        "orientation": [
+          0.8995201384806897,
+          -0.208726494748561,
+          -0.3837925587514325
+        ]
+      },
+      {
+        "label": "superiortemporal-lh",
+        "hemi": "lh",
+        "vertex": 5491,
+        "gain_column": 5491,
+        "position_m": [
+          -0.05487012853112076,
+          0.011421312183320934,
+          0.035385440245678246
+        ],
+        "orientation": [
+          -0.5574766279770818,
+          -0.456201107280952,
+          -0.693614091982955
+        ]
+      },
+      {
+        "label": "inferiorparietal-lh",
+        "hemi": "lh",
+        "vertex": 8325,
+        "gain_column": 8325,
+        "position_m": [
+          -0.04197617870568613,
+          -0.032697992985992866,
+          0.06999180796512598
+        ],
+        "orientation": [
+          -0.7113352946175817,
+          0.6707525884310731,
+          0.2099834733634859
+        ]
+      },
+      {
+        "label": "lateraloccipital-lh",
+        "hemi": "lh",
+        "vertex": 5285,
+        "gain_column": 5285,
+        "position_m": [
+          -0.031029242919069007,
+          -0.05644990801336351,
+          0.04256061863334243
+        ],
+        "orientation": [
+          -0.7499679686312947,
+          -0.21578615104797555,
+          0.6252872850874824
+        ]
+      },
+      {
+        "label": "superiorfrontal-rh",
+        "hemi": "rh",
+        "vertex": 994,
+        "gain_column": 11236,
+        "position_m": [
+          0.006908513042534837,
+          0.0593646279030684,
+          0.08068392882995482
+        ],
+        "orientation": [
+          -0.9082134962901396,
+          0.21693283202131167,
+          0.357894223103342
+        ]
+      },
+      {
+        "label": "superiortemporal-rh",
+        "hemi": "rh",
+        "vertex": 5721,
+        "gain_column": 15963,
+        "position_m": [
+          0.050939573154928496,
+          0.015076477622508157,
+          0.034151801788730576
+        ],
+        "orientation": [
+          0.5305234868314382,
+          -0.5568052204096577,
+          -0.6391502441053583
+        ]
+      },
+      {
+        "label": "inferiorparietal-rh",
+        "hemi": "rh",
+        "vertex": 301,
+        "gain_column": 10543,
+        "position_m": [
+          0.04446335453445226,
+          -0.025950640210524966,
+          0.07024453474633888
+        ],
+        "orientation": [
+          0.69976799182552,
+          0.7143611249579974,
+          0.003590816590380212
+        ]
+      },
+      {
+        "label": "lateraloccipital-rh",
+        "hemi": "rh",
+        "vertex": 1522,
+        "gain_column": 11764,
+        "position_m": [
+          0.027817467841233186,
+          -0.05492550395219738,
+          0.04535052758377979
+        ],
+        "orientation": [
+          0.5605661587150951,
+          -0.28948092387938706,
+          0.775864850672582
+        ]
+      }
+    ],
+    "geometry_provenance": "matched_fsaverage_bem"
+  },
+  "lead_field": {
+    "scale_convention": "frobenius_matched_to_random_sample",
+    "scale_value": 0.004836319746935058,
+    "frobenius_norm_used": 2.82842713670218,
+    "frobenius_norm_raw_bem": 584.8304671118265,
+    "referenced_rank": 8,
+    "condition_number": 22.592602180893447
+  }
+}

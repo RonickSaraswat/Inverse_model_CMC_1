@@ -1,0 +1,278 @@
+{
+  "script": "build_channel_certificate.py",
+  "timestamp_utc": "2026-08-04T17:20:41.058764+00:00",
+  "data_root": "data/hbn/R11_mini_L100_bdf",
+  "pattern": "sub-*/eeg/*task-RestingState_eeg.bdf",
+  "montage": "GSN-HydroCel-129",
+  "n_select": 16,
+  "dropped": [
+    "Cz"
+  ],
+  "sfreq_hz": 100.0,
+  "selection_rule": "greedy farthest-point sampling over montage 3-D positions, seeded at the electrode nearest the pool centroid. Deterministic and independent of file channel order.",
+  "reference_convention": "option B: common-average-reference over the full post-drop pool, then select. Matches the HBN pipeline (drop Cz, average-reference 128).",
+  "geometry_checks": {
+    "min_pairwise_separation_mm": 57.18,
+    "median_pairwise_separation_mm": 136.16,
+    "bounding_box_mm": {
+      "x": [
+        -80.03,
+        73.88
+      ],
+      "y": [
+        -89.47,
+        99.91
+      ],
+      "z": [
+        -52.78,
+        127.11
+      ]
+    },
+    "reference_operator_shape": [
+      16,
+      128
+    ],
+    "reference_operator_annihilates_constant": true,
+    "reference_operator_row_sums": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "per_recording": {
+    "sub-NDARAB678VYW": {
+      "path": "data/hbn/R11_mini_L100_bdf/sub-NDARAB678VYW/eeg/sub-NDARAB678VYW_task-RestingState_eeg.bdf",
+      "n_channels": 129,
+      "channel_types": [
+        "eeg"
+      ],
+      "sfreq_hz": 100.0,
+      "n_times": 34600,
+      "duration_s": 346.0,
+      "bads": []
+    },
+    "sub-NDARAG788YV9": {
+      "path": "data/hbn/R11_mini_L100_bdf/sub-NDARAG788YV9/eeg/sub-NDARAG788YV9_task-RestingState_eeg.bdf",
+      "n_channels": 129,
+      "channel_types": [
+        "eeg"
+      ],
+      "sfreq_hz": 100.0,
+      "n_times": 51200,
+      "duration_s": 512.0,
+      "bads": []
+    },
+    "sub-NDARAM946HJE": {
+      "path": "data/hbn/R11_mini_L100_bdf/sub-NDARAM946HJE/eeg/sub-NDARAM946HJE_task-RestingState_eeg.bdf",
+      "n_channels": 129,
+      "channel_types": [
+        "eeg"
+      ],
+      "sfreq_hz": 100.0,
+      "n_times": 38800,
+      "duration_s": 388.0,
+      "bads": []
+    },
+    "sub-NDARAY977BZT": {
+      "path": "data/hbn/R11_mini_L100_bdf/sub-NDARAY977BZT/eeg/sub-NDARAY977BZT_task-RestingState_eeg.bdf",
+      "n_channels": 129,
+      "channel_types": [
+        "eeg"
+      ],
+      "sfreq_hz": 100.0,
+      "n_times": 40700,
+      "duration_s": 407.0,
+      "bads": []
+    },
+    "sub-NDARAZ532KK0": {
+      "path": "data/hbn/R11_mini_L100_bdf/sub-NDARAZ532KK0/eeg/sub-NDARAZ532KK0_task-RestingState_eeg.bdf",
+      "n_channels": 129,
+      "channel_types": [
+        "eeg"
+      ],
+      "sfreq_hz": 100.0,
+      "n_times": 53200,
+      "duration_s": 532.0,
+      "bads": []
+    },
+    "sub-NDARCE912ZXW": {
+      "path": "data/hbn/R11_mini_L100_bdf/sub-NDARCE912ZXW/eeg/sub-NDARCE912ZXW_task-RestingState_eeg.bdf",
+      "n_channels": 129,
+      "channel_types": [
+        "eeg"
+      ],
+      "sfreq_hz": 100.0,
+      "n_times": 41300,
+      "duration_s": 413.0,
+      "bads": []
+    },
+    "sub-NDARCM214WFE": {
+      "path": "data/hbn/R11_mini_L100_bdf/sub-NDARCM214WFE/eeg/sub-NDARCM214WFE_task-RestingState_eeg.bdf",
+      "n_channels": 129,
+      "channel_types": [
+        "eeg"
+      ],
+      "sfreq_hz": 100.0,
+      "n_times": 49600,
+      "duration_s": 496.0,
+      "bads": []
+    },
+    "sub-NDARDL033XRG": {
+      "path": "data/hbn/R11_mini_L100_bdf/sub-NDARDL033XRG/eeg/sub-NDARDL033XRG_task-RestingState_eeg.bdf",
+      "n_channels": 129,
+      "channel_types": [
+        "eeg"
+      ],
+      "sfreq_hz": 100.0,
+      "n_times": 34300,
+      "duration_s": 343.0,
+      "bads": []
+    },
+    "sub-NDARDT889RT9": {
+      "path": "data/hbn/R11_mini_L100_bdf/sub-NDARDT889RT9/eeg/sub-NDARDT889RT9_task-RestingState_eeg.bdf",
+      "n_channels": 129,
+      "channel_types": [
+        "eeg"
+      ],
+      "sfreq_hz": 100.0,
+      "n_times": 33100,
+      "duration_s": 331.0,
+      "bads": []
+    },
+    "sub-NDARDZ794ZVP": {
+      "path": "data/hbn/R11_mini_L100_bdf/sub-NDARDZ794ZVP/eeg/sub-NDARDZ794ZVP_task-RestingState_eeg.bdf",
+      "n_channels": 129,
+      "channel_types": [
+        "eeg"
+      ],
+      "sfreq_hz": 100.0,
+      "n_times": 36900,
+      "duration_s": 369.0,
+      "bads": []
+    },
+    "sub-NDAREV869CPW": {
+      "path": "data/hbn/R11_mini_L100_bdf/sub-NDAREV869CPW/eeg/sub-NDAREV869CPW_task-RestingState_eeg.bdf",
+      "n_channels": 129,
+      "channel_types": [
+        "eeg"
+      ],
+      "sfreq_hz": 100.0,
+      "n_times": 38900,
+      "duration_s": 389.0,
+      "bads": []
+    },
+    "sub-NDARFN221WW5": {
+      "path": "data/hbn/R11_mini_L100_bdf/sub-NDARFN221WW5/eeg/sub-NDARFN221WW5_task-RestingState_eeg.bdf",
+      "n_channels": 129,
+      "channel_types": [
+        "eeg"
+      ],
+      "sfreq_hz": 100.0,
+      "n_times": 35000,
+      "duration_s": 350.0,
+      "bads": []
+    },
+    "sub-NDARFV289RKB": {
+      "path": "data/hbn/R11_mini_L100_bdf/sub-NDARFV289RKB/eeg/sub-NDARFV289RKB_task-RestingState_eeg.bdf",
+      "n_channels": 129,
+      "channel_types": [
+        "eeg"
+      ],
+      "sfreq_hz": 100.0,
+      "n_times": 36000,
+      "duration_s": 360.0,
+      "bads": []
+    },
+    "sub-NDARFY623ZTE": {
+      "path": "data/hbn/R11_mini_L100_bdf/sub-NDARFY623ZTE/eeg/sub-NDARFY623ZTE_task-RestingState_eeg.bdf",
+      "n_channels": 129,
+      "channel_types": [
+        "eeg"
+      ],
+      "sfreq_hz": 100.0,
+      "n_times": 45700,
+      "duration_s": 457.0,
+      "bads": []
+    },
+    "sub-NDARGA890MKA": {
+      "path": "data/hbn/R11_mini_L100_bdf/sub-NDARGA890MKA/eeg/sub-NDARGA890MKA_task-RestingState_eeg.bdf",
+      "n_channels": 129,
+      "channel_types": [
+        "eeg"
+      ],
+      "sfreq_hz": 100.0,
+      "n_times": 34800,
+      "duration_s": 348.0,
+      "bads": []
+    },
+    "sub-NDARHN206XY3": {
+      "path": "data/hbn/R11_mini_L100_bdf/sub-NDARHN206XY3/eeg/sub-NDARHN206XY3_task-RestingState_eeg.bdf",
+      "n_channels": 129,
+      "channel_types": [
+        "eeg"
+      ],
+      "sfreq_hz": 100.0,
+      "n_times": 34800,
+      "duration_s": 348.0,
+      "bads": []
+    },
+    "sub-NDARHP518FUR": {
+      "path": "data/hbn/R11_mini_L100_bdf/sub-NDARHP518FUR/eeg/sub-NDARHP518FUR_task-RestingState_eeg.bdf",
+      "n_channels": 129,
+      "channel_types": [
+        "eeg"
+      ],
+      "sfreq_hz": 100.0,
+      "n_times": 46800,
+      "duration_s": 468.0,
+      "bads": []
+    },
+    "sub-NDARJL292RYV": {
+      "path": "data/hbn/R11_mini_L100_bdf/sub-NDARJL292RYV/eeg/sub-NDARJL292RYV_task-RestingState_eeg.bdf",
+      "n_channels": 129,
+      "channel_types": [
+        "eeg"
+      ],
+      "sfreq_hz": 100.0,
+      "n_times": 36000,
+      "duration_s": 360.0,
+      "bads": []
+    },
+    "sub-NDARKM199DXW": {
+      "path": "data/hbn/R11_mini_L100_bdf/sub-NDARKM199DXW/eeg/sub-NDARKM199DXW_task-RestingState_eeg.bdf",
+      "n_channels": 129,
+      "channel_types": [
+        "eeg"
+      ],
+      "sfreq_hz": 100.0,
+      "n_times": 36300,
+      "duration_s": 363.0,
+      "bads": []
+    },
+    "sub-NDARKW236TN7": {
+      "path": "data/hbn/R11_mini_L100_bdf/sub-NDARKW236TN7/eeg/sub-NDARKW236TN7_task-RestingState_eeg.bdf",
+      "n_channels": 129,
+      "channel_types": [
+        "eeg"
+      ],
+      "sfreq_hz": 100.0,
+      "n_times": 35200,
+      "duration_s": 352.0,
+      "bads": []
+    }
+  },
+  "all_recordings_share_identical_ordered_channel_list": true
+}

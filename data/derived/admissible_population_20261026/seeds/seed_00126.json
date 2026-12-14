@@ -1,0 +1,95 @@
+{
+ "seed": 126,
+ "gate": {
+  "pyramidal_rate_hz": 4.097906554098816,
+  "aperiodic_exponent": 2.233014501092636,
+  "rate_ok": true,
+  "exponent_ok": true,
+  "state_clamped": false,
+  "any_nan": false,
+  "admissible": true
+ },
+ "certificate": {
+  "sigma": 496.7369849986565,
+  "signal_std": 19869.47939994626,
+  "s_max": 9751112.207626028,
+  "eps_measured": 183.3558175572797,
+  "eps_extrapolated": 22.684299706301527,
+  "eps": 183.3558175572797,
+  "eps_over_resolution_scale": 0.08468205653028618,
+  "numerically_decidable": true,
+  "n_above_eps": 49,
+  "n_identified": 30,
+  "n_identified_above_eps": 30,
+  "rel_frobenius_j32_vs_j64": 1.8339326542022617e-05,
+  "effective_self_gain": 1.6874998807907104,
+  "clamped": false,
+  "rows": {
+   "log_gain_ratio": {
+    "rho": 0.9490198429608726,
+    "kappa_target_only_bound": 0.2633941460391038,
+    "kappa_full_prior_bound": 0.053311990750249394,
+    "kappa_full_prior_as_computed": 0.06256877388580963,
+    "kappa_lower": 0.2633941460391038,
+    "energy_below_eps": 0.05063844571361804
+   },
+   "log_effective_drive_ratio": {
+    "rho": 0.9043149524904136,
+    "kappa_target_only_bound": 0.5331385944040427,
+    "kappa_full_prior_bound": 0.14784226574506665,
+    "kappa_full_prior_as_computed": 0.1705585359418518,
+    "kappa_lower": 0.5331385944040427,
+    "energy_below_eps": 0.1628140466740706
+   },
+   "log_coupling_ratio_effect_grouped": {
+    "rho": 0.140596586621758,
+    "kappa_target_only_bound": 0.8423100635832229,
+    "kappa_full_prior_bound": 0.7274311969762657,
+    "kappa_full_prior_as_computed": 0.848013861854888,
+    "kappa_lower": 0.8423100635832229,
+    "energy_below_eps": 0.788142126523196
+   },
+   "log_coupling_ratio_pyramidal": {
+    "rho": 0.21992015723774563,
+    "kappa_target_only_bound": 0.8235445344839005,
+    "kappa_full_prior_bound": 0.6596905037783374,
+    "kappa_full_prior_as_computed": 0.7740965749568824,
+    "kappa_lower": 0.8235445344839005,
+    "energy_below_eps": 0.7008268072083483
+   },
+   "log_self_inhibition_ratio": {
+    "rho": 0.07368462881935893,
+    "kappa_target_only_bound": 0.8661163064495501,
+    "kappa_full_prior_bound": 0.8353108680617205,
+    "kappa_full_prior_as_computed": 0.965303028783818,
+    "kappa_lower": 0.8661163064495501,
+    "energy_below_eps": 0.9305784655057355
+   },
+   "log_self_inhibition_ratio_all_layers": {
+    "rho": 0.034107118366132505,
+    "kappa_target_only_bound": 0.8743148359694859,
+    "kappa_full_prior_bound": 0.8621146709813369,
+    "kappa_full_prior_as_computed": 0.9876415343746576,
+    "kappa_lower": 0.8743148359694859,
+    "energy_below_eps": 0.9620570099834511
+   },
+   "log_tau_ratio": {
+    "rho": 0.9138922111168654,
+    "kappa_target_only_bound": 0.500354905055467,
+    "kappa_full_prior_bound": 0.13031735613976625,
+    "kappa_full_prior_as_computed": 0.15055628677742583,
+    "kappa_lower": 0.500354905055467,
+    "energy_below_eps": 0.14486910790738547
+   },
+   "log_tau_common_mode": {
+    "rho": 0.9135397964778352,
+    "kappa_target_only_bound": 0.49657864482214303,
+    "kappa_full_prior_bound": 0.13111904742753158,
+    "kappa_full_prior_as_computed": 0.15227329781338506,
+    "kappa_lower": 0.49657864482214303,
+    "energy_below_eps": 0.14063313485240003
+   }
+  }
+ },
+ "seconds": 8.130761861801147
+}

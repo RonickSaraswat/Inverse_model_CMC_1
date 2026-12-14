@@ -1,0 +1,53 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cmc-inverse"
+version = "1.0.0"
+description = "Variance-ratio checks of fitted excitation-inhibition ratios in a canonical microcircuit model of resting EEG"
+readme = "README.md"
+requires-python = "==3.12.*"
+license = { text = "MIT" }
+authors = [{ name = "Ronick Saraswat" }, { name = "Christian O'Reilly" }]
+dependencies = [
+    "numpy==2.3.5",
+    "scipy==1.17.0",
+    "torch==2.5.1",
+    "pyyaml==6.0.3",
+    "matplotlib==3.10.8",
+]
+
+[project.optional-dependencies]
+eeg = ["mne==1.13.2", "pyprep==0.10.0", "scikit-learn==1.8.0", "nibabel==5.4.2"]
+sampling = ["pyro-ppl==1.9.1", "arviz==0.23.4"]
+dev = ["pytest==9.0.3", "ruff==0.15.12"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["cmc_inverse*"]
+
+[tool.setuptools.package-data]
+"cmc_inverse.configs" = ["*.yaml"]
+
+[tool.ruff]
+line-length = 99
+target-version = "py312"
+extend-exclude = [
+    # byte-identical to the SHA-256 recorded before the saturation runs (see protocol/)
+    "src/cmc_inverse/scripts/analyse_saturation_experiment.py",
+    "src/cmc_inverse/scripts/run_stationary_test.py",
+]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff.lint.per-file-ignores]
+"__init__.py" = ["F401"]
+
+[tool.ruff.lint.pycodestyle]
+# formatter wraps code at 99; a few long docstring and comment lines are left intact
+max-line-length = 140

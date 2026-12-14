@@ -1,0 +1,485 @@
+{
+  "spec": {
+    "label_set_name": "medial",
+    "label_names": [
+      "superiorfrontal-lh",
+      "precuneus-lh",
+      "posteriorcingulate-lh",
+      "medialorbitofrontal-lh",
+      "superiorfrontal-rh",
+      "precuneus-rh",
+      "posteriorcingulate-rh",
+      "medialorbitofrontal-rh"
+    ],
+    "subject": "fsaverage",
+    "trans": "fsaverage",
+    "parc": "aparc",
+    "mindist_mm": 5.0
+  },
+  "channel_space": {
+    "montage_name": "GSN-HydroCel-129",
+    "coord_frame": "head",
+    "n_pool": 128,
+    "n_selected": 16,
+    "pool_names": [
+      "E1",
+      "E2",
+      "E3",
+      "E4",
+      "E5",
+      "E6",
+      "E7",
+      "E8",
+      "E9",
+      "E10",
+      "E11",
+      "E12",
+      "E13",
+      "E14",
+      "E15",
+      "E16",
+      "E17",
+      "E18",
+      "E19",
+      "E20",
+      "E21",
+      "E22",
+      "E23",
+      "E24",
+      "E25",
+      "E26",
+      "E27",
+      "E28",
+      "E29",
+      "E30",
+      "E31",
+      "E32",
+      "E33",
+      "E34",
+      "E35",
+      "E36",
+      "E37",
+      "E38",
+      "E39",
+      "E40",
+      "E41",
+      "E42",
+      "E43",
+      "E44",
+      "E45",
+      "E46",
+      "E47",
+      "E48",
+      "E49",
+      "E50",
+      "E51",
+      "E52",
+      "E53",
+      "E54",
+      "E55",
+      "E56",
+      "E57",
+      "E58",
+      "E59",
+      "E60",
+      "E61",
+      "E62",
+      "E63",
+      "E64",
+      "E65",
+      "E66",
+      "E67",
+      "E68",
+      "E69",
+      "E70",
+      "E71",
+      "E72",
+      "E73",
+      "E74",
+      "E75",
+      "E76",
+      "E77",
+      "E78",
+      "E79",
+      "E80",
+      "E81",
+      "E82",
+      "E83",
+      "E84",
+      "E85",
+      "E86",
+      "E87",
+      "E88",
+      "E89",
+      "E90",
+      "E91",
+      "E92",
+      "E93",
+      "E94",
+      "E95",
+      "E96",
+      "E97",
+      "E98",
+      "E99",
+      "E100",
+      "E101",
+      "E102",
+      "E103",
+      "E104",
+      "E105",
+      "E106",
+      "E107",
+      "E108",
+      "E109",
+      "E110",
+      "E111",
+      "E112",
+      "E113",
+      "E114",
+      "E115",
+      "E116",
+      "E117",
+      "E118",
+      "E119",
+      "E120",
+      "E121",
+      "E122",
+      "E123",
+      "E124",
+      "E125",
+      "E126",
+      "E127",
+      "E128"
+    ],
+    "selected_names": [
+      "E7",
+      "E119",
+      "E69",
+      "E32",
+      "E97",
+      "E9",
+      "E52",
+      "E94",
+      "E116",
+      "E24",
+      "E72",
+      "E56",
+      "E79",
+      "E1",
+      "E40",
+      "E83"
+    ],
+    "selected_positions_m": [
+      [
+        -0.013250134885,
+        0.02880136457,
+        0.124361753118
+      ],
+      [
+        0.064253978431,
+        0.018577017157,
+        -0.052781563471
+      ],
+      [
+        -0.038206979632,
+        -0.081893649045,
+        0.012804178777
+      ],
+      [
+        -0.062663421035,
+        0.059767225209,
+        0.001432231079
+      ],
+      [
+        0.07100405544,
+        -0.044335140535,
+        0.069673701909
+      ],
+      [
+        0.029183262959,
+        0.099913057942,
+        0.037350324863
+      ],
+      [
+        -0.06313508749,
+        -0.04013305813,
+        0.093252382341
+      ],
+      [
+        0.040980171412,
+        -0.071540907782,
+        -0.014786443384
+      ],
+      [
+        0.073883287609,
+        0.037593720415,
+        0.058102559967
+      ],
+      [
+        -0.04828196764,
+        0.072544971643,
+        0.075705914635
+      ],
+      [
+        0.0,
+        -0.076352127452,
+        0.09391630779
+      ],
+      [
+        -0.066856637597,
+        -0.029459373132,
+        -0.023047422023
+      ],
+      [
+        0.024585524574,
+        -0.025039403456,
+        0.127112295076
+      ],
+      [
+        0.062663421035,
+        0.059767225209,
+        0.001432231079
+      ],
+      [
+        -0.080032609403,
+        0.005651704206,
+        0.058140447083
+      ],
+      [
+        0.029653508216,
+        -0.089468549379,
+        0.046815890934
+      ]
+    ],
+    "reference_mode": "pool_average_then_subset",
+    "ordering_sha256": "a746a3b35480243597a57eac512598f7d11b0d6f53977c4ad80006d900b494c7",
+    "reference_operator_sha256": "843835005f4f45b388adab358972a6f6aebfcdc4c19790bc75ace8edeb350de8"
+  },
+  "head_model": {
+    "src": "~/mne_data/MNE-fsaverage-data/fsaverage/bem/fsaverage-ico-5-src.fif",
+    "bem": "~/mne_data/MNE-fsaverage-data/fsaverage/bem/fsaverage-5120-5120-5120-bem-sol.fif",
+    "src_n_vertices": [
+      10242,
+      10242
+    ],
+    "source_orientation": "fixed, surface-normal (use_cps=True)"
+  },
+  "software": {
+    "mne": "1.11.0",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "sources": [
+    {
+      "label": "superiorfrontal-lh",
+      "hemi": "lh",
+      "vertex": 7592,
+      "gain_column": 7592,
+      "position_m": [
+        -0.01139365366992034,
+        0.053722342668732985,
+        0.07942876678858529
+      ],
+      "orientation": [
+        0.8995201384806897,
+        -0.208726494748561,
+        -0.3837925587514325
+      ]
+    },
+    {
+      "label": "precuneus-lh",
+      "hemi": "lh",
+      "vertex": 6935,
+      "gain_column": 6935,
+      "position_m": [
+        -0.013173127903460658,
+        -0.022350294193155835,
+        0.07789419540877321
+      ],
+      "orientation": [
+        0.6879525248119781,
+        0.4737532054380086,
+        -0.549799185824431
+      ]
+    },
+    {
+      "label": "posteriorcingulate-lh",
+      "hemi": "lh",
+      "vertex": 76,
+      "gain_column": 76,
+      "position_m": [
+        -0.009962876497822395,
+        0.014262441587201562,
+        0.07918889787296432
+      ],
+      "orientation": [
+        -0.39378344502758544,
+        0.16156639234346876,
+        0.9048928750588752
+      ]
+    },
+    {
+      "label": "medialorbitofrontal-lh",
+      "hemi": "lh",
+      "vertex": 4872,
+      "gain_column": 4872,
+      "position_m": [
+        -0.010384885529557743,
+        0.06545151279734253,
+        0.022120117964765092
+      ],
+      "orientation": [
+        0.7824468301063265,
+        -0.06394750236992483,
+        0.6194252415605213
+      ]
+    },
+    {
+      "label": "superiorfrontal-rh",
+      "hemi": "rh",
+      "vertex": 994,
+      "gain_column": 11236,
+      "position_m": [
+        0.006908513042534837,
+        0.0593646279030684,
+        0.08068392882995482
+      ],
+      "orientation": [
+        -0.9082134962901396,
+        0.21693283202131167,
+        0.357894223103342
+      ]
+    },
+    {
+      "label": "precuneus-rh",
+      "hemi": "rh",
+      "vertex": 7312,
+      "gain_column": 17554,
+      "position_m": [
+        0.009123578822609849,
+        -0.022477073525704553,
+        0.08023624686336689
+      ],
+      "orientation": [
+        -0.7285510259776841,
+        0.6800769091297004,
+        -0.08190638137642058
+      ]
+    },
+    {
+      "label": "posteriorcingulate-rh",
+      "hemi": "rh",
+      "vertex": 5041,
+      "gain_column": 15283,
+      "position_m": [
+        0.006895134941049697,
+        0.014773314251482247,
+        0.07957007861984
+      ],
+      "orientation": [
+        0.2665237150742307,
+        0.09820505345253189,
+        0.9588122638632721
+      ]
+    },
+    {
+      "label": "medialorbitofrontal-rh",
+      "hemi": "rh",
+      "vertex": 3711,
+      "gain_column": 13953,
+      "position_m": [
+        0.006082837282080049,
+        0.06517885972473485,
+        0.02398625046186357
+      ],
+      "orientation": [
+        -0.5796178381754292,
+        -0.11424812420131683,
+        0.8068398401729605
+      ]
+    }
+  ],
+  "units": {
+    "lead_field": "V per unit dipole moment (A*m), MNE forward convention",
+    "positions": "metres, MNE head frame"
+  },
+  "scaling_convention": "no rescaling applied at build time; the lead field is stored in raw MNE forward units. Any normalisation is applied downstream and recorded there.",
+  "raw_pool_lead_field": {
+    "shape": [
+      128,
+      8
+    ],
+    "sha256": "8dffa7d3d44689381f0219b75a989bea7250a14c13f0bbdd7fd9ad88c92e2c6e",
+    "singular_values": [
+      1015.9374710419908,
+      647.5457085869426,
+      502.87519421656856,
+      378.5911824152363,
+      199.4517673795045,
+      176.5487686161246,
+      78.98259943847265,
+      48.61153091072018
+    ],
+    "numerical_rank": 8,
+    "rank_tolerance": 2.8874679601414947e-11,
+    "condition_number": 20.899104636466998,
+    "participation_ratio": 2.7963555589306295,
+    "frobenius_norm": 1388.2402318401878,
+    "column_norms": [
+      533.4134622630958,
+      558.6358516583138,
+      457.86919909959994,
+      388.4788116854176,
+      521.3617220640446,
+      600.8433444597031,
+      450.66295799417594,
+      366.2228047000826
+    ]
+  },
+  "referenced_lead_field": {
+    "shape": [
+      16,
+      8
+    ],
+    "sha256": "d88fe2de1ef8dfba81c3514edbe5b08a870a838da43b383607566a1c7ae40d57",
+    "singular_values": [
+      364.2235505282611,
+      220.54446723734011,
+      172.08767486817476,
+      135.78320135699929,
+      62.84982992849141,
+      46.363178462444296,
+      18.004050993678334,
+      11.860823765563516
+    ],
+    "numerical_rank": 8,
+    "rank_tolerance": 1.2939819901030387e-12,
+    "condition_number": 30.70811587182845,
+    "participation_ratio": 2.625082278498499,
+    "frobenius_norm": 485.7101736966875,
+    "column_norms": [
+      191.37479949305492,
+      188.39971587660207,
+      162.77065868165337,
+      130.22025647726602,
+      180.35194114000748,
+      214.27592453056764,
+      151.00661197359267,
+      138.20279345320526
+    ]
+  },
+  "common_average_reference": true,
+  "common_average_reference_check": {
+    "definition": "columns of the referenced lead field must sum to ~0 only if the selection is the whole pool; for a strict subset the residual is reported, not asserted",
+    "selection_is_whole_pool": false,
+    "max_abs_column_sum": 101.38355482369661,
+    "operator_annihilates_constant": true
+  },
+  "geometry_sha256": "32b54a44044c945900eb8c6585df6f597b2480ba842db4999aae043ca44fd9a6",
+  "provenance": {
+    "script": "build_matched_leadfield.py",
+    "timestamp_utc": "2026-08-05T21:16:49.557579+00:00",
+    "certificate": "results_estimability/channel_certificate_20260804/channel_certificate.json",
+    "label_set": "medial"
+  }
+}
